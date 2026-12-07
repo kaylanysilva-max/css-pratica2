@@ -1,1 +1,90 @@
+html { 
+  font-size: 100%;
+}
+body{
+  font-family: Arial, helvetica, sans-serif;
+  font-size:1rem;
+  line-height:1,6;
+}
+h1{
+  font-size:3rem;
+  font-weight:700;
+  line-height: 1,15;
+  text-shadow: 1px 2px 3px rgba(0,0,0,0,2);
+}
+.metadados{
+  font: italic 700 0.875rem/1.4 Atial, sans-serif;
+}
+.cabecalho{
+  text-align: center;
+}
+.resumo{
+  text-align:start;
+  text-indent: 1.sem;
+}
+.identificacao{
+  text-transform:uppercase;
+  letter-spacing: 0.08em;
+}
+.experimento-espacos{
+  word-spacing:0.25em;
+}
+a{
+  text-decoration: underline;
+}
+.mensagem-pre{
+  white-space:pre-wrap;
+}
+.codigo-longo{
+  overrflow-wrap: anywhere;
+}
+.titulo-curto{
+  max-width:20rem;
+  overflow:hidden;
+  white-space: nowrap;
+  text-overline: ellipsis;
+}
+.amostra-tipo{
+  display: inline-block;
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
